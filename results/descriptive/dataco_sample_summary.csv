@@ -1,4 +1,4 @@
-Market,Shipping Mode,orders,cancelled,late_rate,mean_delay_days
+market,shipping_mode,orders,cancelled,late_rate,mean_delay_days
 Africa,First Class,169,4,1.0,1.0
 Africa,Same Day,71,1,0.429,0.429
 Africa,Second Class,218,9,0.837,2.144

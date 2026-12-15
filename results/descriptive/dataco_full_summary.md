@@ -1,4 +1,4 @@
-| Market | Shipping Mode | orders | cancelled | late_rate | mean_delay_days |
+| market | shipping_mode | orders | cancelled | late_rate | mean_delay_days |
 |---|---|---|---|---|---|
 | Africa | First Class | 557 | 21 | 1.0 | 1.0 |
 | Africa | Same Day | 234 | 11 | 0.471 | 0.471 |
