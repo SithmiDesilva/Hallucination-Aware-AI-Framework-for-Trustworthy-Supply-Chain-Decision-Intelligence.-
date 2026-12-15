@@ -1,4 +1,4 @@
-Order Status,Advance shipping,Late delivery,Shipping canceled,Shipping on time
+order_status,Advance shipping,Late delivery,Shipping canceled,Shipping on time
 CANCELED,0,0,1367,0
 CLOSED,1777,4112,0,1360
 COMPLETE,5174,12521,0,4021
