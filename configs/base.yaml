@@ -3,7 +3,7 @@
 seed: 42
 
 data:
-  m5_stores: [CA_1, TX_2, WI_3]
+  m5_stores: [CA_1, CA_2, CA_3, CA_4, TX_1, TX_2, TX_3, WI_1, WI_2, WI_3]   # all 10 stores; the 300 items are kept in every one
   m5_items: 300
   dataco_orders: 20000
 

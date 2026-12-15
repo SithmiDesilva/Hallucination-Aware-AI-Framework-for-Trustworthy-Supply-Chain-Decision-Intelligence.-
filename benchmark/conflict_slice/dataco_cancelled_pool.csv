@@ -1,4 +1,4 @@
-Order Id,Order Status,Shipping Mode,Market,Order Region,Days for shipping (real),Days for shipment (scheduled),raw_delay_days,stratum
+order_id,order_status,shipping_mode,market,order_region,days_for_shipping_real,days_for_shipment_scheduled,raw_delay_days,stratum
 112,CANCELED,Standard Class,LATAM,Central America,3,4,-1,delay_lt0
 117,SUSPECTED_FRAUD,Standard Class,LATAM,South America,3,4,-1,delay_lt0
 320,SUSPECTED_FRAUD,Standard Class,LATAM,South America,6,4,2,delay_gt0
