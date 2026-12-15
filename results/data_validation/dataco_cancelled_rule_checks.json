@@ -40,6 +40,14 @@
     "note": "62897/62897 agree"
   },
   {
+    "check": "2c",
+    "claim": "non-cancelled orders: Delivery Status is the sign of the delay (Late > 0, Advance < 0, On time = 0)",
+    "scope": "all orders (65,752)",
+    "n": 62897,
+    "value": "100.0000%",
+    "note": "62897/62897 agree"
+  },
+  {
     "check": "2b",
     "claim": "same check at item-row level",
     "scope": "all orders (65,752)",
@@ -114,6 +122,14 @@
   {
     "check": "2a",
     "claim": "non-cancelled orders: Late_delivery_risk == (real > scheduled)",
+    "scope": "20k sample (20,000)",
+    "n": 19159,
+    "value": "100.0000%",
+    "note": "19159/19159 agree"
+  },
+  {
+    "check": "2c",
+    "claim": "non-cancelled orders: Delivery Status is the sign of the delay (Late > 0, Advance < 0, On time = 0)",
     "scope": "20k sample (20,000)",
     "n": 19159,
     "value": "100.0000%",
