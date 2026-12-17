@@ -1,5 +1,9 @@
 """Prove the cancelled-order rule on the full DataCo file and on the 20,000-order sample.
 
+Purpose in the research: Gives the thesis the proof that the cancelled-order rule is correct (three
+  checks on the full file and on the 20,000 sample). The gold answers about lateness depend on this
+  rule, so it must be demonstrated before it is relied on.
+
     python -m src.data.dataco_checks
 
 Writes everything to results/data_validation/ :
