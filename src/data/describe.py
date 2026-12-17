@@ -1,5 +1,8 @@
 """Descriptive tables for the methodology chapter.
 
+Purpose in the research: Produces the descriptive tables for the data and methodology chapter (sizes,
+  late rates, sales, simulated shortfall), with totals checked against the raw counts.
+
     python -m src.data.describe     ->  results/descriptive/
 
   dataco_summary(orders)   orders, cancelled, late rate and mean delay by market x shipping mode (+ an All row).
