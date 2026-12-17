@@ -1,5 +1,9 @@
 """Evidence cards: one retrievable unit with a stable ID.
 
+Purpose in the research: Turns the processed M5 and DataCo tables into the evidence cards that B1, B2,
+  B3 and V retrieve from. Cards are computed in pandas, never by an LLM, so the evidence is trustworthy
+  and the gold labels (g_E) can be checked against it.
+
     python -m src.cards.build_cards      ->  data/cards/cards.jsonl (+ cards.jsonl.sha256)
 
 Every field is computed in pandas from data/processed/ (an LLM never writes a card value). `text` is
