@@ -1,4 +1,8 @@
-"""Print SHA-256 hashes of everything in data/raw so they can be recorded in data/raw/README.md."""
+"""Print SHA-256 hashes of everything in data/raw so they can be recorded in data/raw/README.md.
+
+Purpose in the research: Fingerprints the raw downloads (SHA-256) so the exact data used in the study
+  can be recorded and verified later (reproducibility).
+"""
 import hashlib
 
 from src.config import RAW
