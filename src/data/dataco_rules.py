@@ -1,4 +1,7 @@
 """Ground-truth semantics for DataCo delivery questions. Question generation, the gold labeller and
+
+Purpose in the research: Single source of truth for 'was this order late?'. Question generation, the
+  gold labeller and the verifier all call it, so they can never disagree about the ground truth.
 the verifier's lookups all read lateness through this module so the rule lives in one place.
 
 Rule: a cancelled order has no delivery, so it has no delay and cannot be late.

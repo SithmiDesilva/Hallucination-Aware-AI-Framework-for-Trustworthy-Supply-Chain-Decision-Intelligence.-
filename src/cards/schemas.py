@@ -1,5 +1,9 @@
 """One definition of every record that moves through the pipeline (pydantic v2).
 
+Purpose in the research: Defines the shared record types (Card, GoldFact, Question, Claim, GoldLabel,
+  Answer). Every stage (cards, benchmark, systems, verifier, evaluation) exchanges these validated
+  records, so errors surface early and results are comparable across systems.
+
     Card        one retrievable evidence unit; `text` is what retrieval and the generator see,
                 `fields` is what the rule checks and the gold labeller use
     GoldFact    one verified fact behind a benchmark question

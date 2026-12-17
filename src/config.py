@@ -1,4 +1,9 @@
-"""Config and path helpers shared by all packages."""
+"""Config and path helpers shared by all packages.
+
+Purpose in the research: Central place for the repo paths (data/raw, data/processed, cards, runs) and
+  for loading configs/base.yaml. Every module reads its settings through it, so a run is fully described
+  by one config file (reproducibility).
+"""
 from pathlib import Path
 
 import yaml
