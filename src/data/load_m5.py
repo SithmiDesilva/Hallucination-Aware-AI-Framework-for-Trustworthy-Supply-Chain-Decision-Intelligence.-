@@ -1,4 +1,8 @@
-"""M5 loader: pick the 900 item-store series, then reshape wide -> long and join calendar and prices.
+"""M5 loader: pick the 3,000 item-store series (300 items x 10 stores), then reshape wide -> long and join calendar and prices.
+
+Purpose in the research: Selects the study's M5 series and reshapes sales into a long table joined with
+  the calendar and sell prices (days before an item's first price are removed). Its output feeds the
+  simulation, the item-store cards and the M5 questions.
 
 Order matters: sample_scope runs on the WIDE table, before to_long, because the full long table is
 ~59M rows and does not fit in 16 GB.
