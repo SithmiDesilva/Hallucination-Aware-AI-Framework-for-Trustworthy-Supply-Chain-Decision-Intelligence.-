@@ -1,5 +1,9 @@
 """DataCo loader: clean, aggregate item rows to orders, sample 20,000 orders.
 
+Purpose in the research: Cleans DataCo (drops personal columns, applies the cancelled-order rule),
+  aggregates lines to orders and draws the stratified 20,000-order sample. Its output feeds the order
+  cards, the region-month cards and the DataCo questions.
+
 Definitions (also in data/README.md); proven by src/data/dataco_checks.py:
   is_cancelled        = Delivery Status == "Shipping canceled"
   raw_delay_days      = Days for shipping (real) - Days for shipment (scheduled), kept for every order
@@ -8,6 +12,8 @@ Definitions (also in data/README.md); proven by src/data/dataco_checks.py:
   status              = Delivery Status as given
 The raw "Days for shipping (real)" and "Late_delivery_risk" columns are kept untouched.
 """
+
+
 import numpy as np
 import pandas as pd
 
