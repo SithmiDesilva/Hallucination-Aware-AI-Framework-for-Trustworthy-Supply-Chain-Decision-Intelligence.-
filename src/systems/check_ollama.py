@@ -1,5 +1,9 @@
 """Phase 0 check: the generator answers a prompt, returns schema-valid JSON, and sits fully on the GPU.
 
+Purpose in the research: Sanity check run before experiments: confirms the local model answers, returns
+  valid JSON and runs fully on the GPU, so timing and results are not distorted by a mis-configured
+  server.
+
     python -m src.systems.check_ollama
 """
 import json
