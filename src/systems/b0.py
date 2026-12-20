@@ -1,5 +1,9 @@
 """B0, LLM only: the question with no evidence cards.
 
+Purpose in the research: System B0 is the control baseline: the LLM answers with no evidence. It
+  measures how much the model hallucinates and memorises, which every RAG variant (B1, B2, B3, V) is
+  compared against.
+
 It shows what the model says from memory alone, so it doubles as the memorisation check: a number it gets
 right with no cards cannot be credited to retrieval. It is told nothing about abstaining. Whether the
 reply happens to be a refusal is recorded by the frozen abstention rule (abstain.py).
