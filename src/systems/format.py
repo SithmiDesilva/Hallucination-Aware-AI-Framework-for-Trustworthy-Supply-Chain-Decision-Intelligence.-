@@ -1,5 +1,8 @@
 """Prompt files and placeholder filling.
 
+Purpose in the research: Loads prompt files and fills in their placeholders. Keeping prompts in files
+  (not in code) means the exact wording used in every experiment is versioned and reportable.
+
 A prompt file in prompts/ has two sections, `### SYSTEM` and `### USER`, and Jinja2 placeholders such as
 {{ question }}. Prompts contain literal JSON braces, so str.format must not be used.
 """
