@@ -1,5 +1,8 @@
 """Chat with a system in the terminal: type a question, read the answer.
 
+Purpose in the research: Lets you test a system by hand in the terminal and keeps a log of each
+  exchange. It is a manual-inspection tool, separate from the benchmark runs.
+
     python -m src.systems.chat              (B0, the LLM with no data; the other systems are added as they are built)
 
 Every question is answered on its own: the system keeps no memory of earlier turns, exactly as in the
