@@ -1,5 +1,8 @@
 """Tests for src/cards/build_cards.py.
 
+Purpose in the research: Shows the evidence cards equal hand calculations and direct pandas queries,
+  i.e. the retrieval corpus the systems rely on is correct.
+
 Synthetic: deterministic IDs; the text states every non-null field; week and month cards equal hand
 calculations (incomplete weeks and warm-up weeks get no card); order cards (cancelled orders keep the raw
 recorded days, with null delay and lateness); region-month cards (late rate over non-cancelled orders only).

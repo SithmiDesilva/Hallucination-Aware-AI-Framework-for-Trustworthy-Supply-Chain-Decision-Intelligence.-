@@ -1,4 +1,8 @@
 """What counts as an abstention: the plan's pattern (Prompts, "Abstention detection"), applied
+
+Purpose in the research: Decides whether an answer is a refusal. Abstention behaviour is a core outcome
+  of the study (does the system refuse when it should?), so the rule is frozen and shared by all systems
+  and the evaluation.
 case-insensitively after trimming whitespace.
 
 The plan says to refine this pattern on the development set by reading every answer it misses or wrongly

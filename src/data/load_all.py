@@ -1,4 +1,8 @@
-"""One command to build both processed datasets:  python -m src.data.load_all"""
+"""One command to build both processed datasets:  python -m src.data.load_all
+
+Purpose in the research: Convenience entry point that builds the processed M5 and DataCo tables in one
+  command. It is the first step of the whole pipeline.
+"""
 from src.data.load_dataco import build_dataco
 from src.data.load_m5 import build_m5
 

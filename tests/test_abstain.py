@@ -1,5 +1,8 @@
 """Tests for src/systems/abstain.py: the plan's version-1 abstention pattern.
 
+Purpose in the research: Protects the frozen abstention rule so a silent change cannot alter reported
+  results.
+
 The plan: refine the pattern on the development set by reading every answer it misses or wrongly catches,
 then freeze it (and report its precision and recall on the 100 human-annotated answers). Until that
 refinement, these tests pin the pattern to the plan's text, and the "known misses" list records what version 1

@@ -1,4 +1,8 @@
 """One LLM wrapper with two back ends, chosen by `generator.backend` in the config:
+
+Purpose in the research: The one model interface all systems use (same model, temperature 0, fixed
+  seed), with resumable logging. A single wrapper guarantees that differences between systems come from
+  the method, not from the model settings.
 Ollama on the laptop, vLLM on Kaggle (not implemented yet: written when the Kaggle runs are set up).
 
 Temperature 0 and a fixed seed, context capped at `num_ctx`. Use it as a context manager: the model stays

@@ -1,5 +1,9 @@
 """Inventory simulation: observed daily sales are treated as demand under a fixed (s, S)-style policy.
 
+Purpose in the research: Creates the simulated stock quantities (safety stock, reorder point, shortfall)
+  from observed sales. They are the derived supply-chain facts that cards report and that systems must
+  state correctly instead of inventing.
+
     SS_t  = z * sigma_t * sqrt(L)
     ROP_t = mu_t * L + SS_t
     S_t   = ROP_t + mu_t * R

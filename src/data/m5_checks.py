@@ -1,4 +1,8 @@
 """M5 counterpart of the DataCo "two definitions disagree" check: where does the same observation
+
+Purpose in the research: Finds where M5 facts admit two readings, or where observed sales and the
+  simulation disagree. Each finding is a candidate conflicting-evidence question for the M5 side of the
+  evaluation.
 admit two readings, or where do the observed data and the simulation disagree?
 
     python -m src.data.m5_checks

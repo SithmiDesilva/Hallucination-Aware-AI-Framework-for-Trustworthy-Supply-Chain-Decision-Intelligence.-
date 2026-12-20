@@ -12,6 +12,10 @@ Not done on purpose: filling missing values (the columns that have any are dropp
 one-hot encoding (delivery status, shipping mode and market stay text), capping sales or prices, customer-segmentation
 (RFM) features, and the access-logs file (not relevant; it holds IP addresses) is never read.
 
+Purpose in the research: Cleans DataCo (drops personal columns, applies the cancelled-order rule),
+  aggregates lines to orders and draws the stratified 20,000-order sample. Its output feeds the order
+  cards, the region-month cards and the DataCo questions.
+
 Definitions (also in data/README.md); proven by src/data/dataco_checks.py:
   is_cancelled        = delivery_status == "Shipping canceled"  (identical to order_status CANCELED / SUSPECTED_FRAUD)
   raw_delay_days      = days_for_shipping_real - days_for_shipment_scheduled, kept for every order

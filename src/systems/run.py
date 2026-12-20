@@ -1,5 +1,9 @@
 """Run one system over one split and write runs/<date>_<system>_<split>_<git-hash>/ :
 
+Purpose in the research: Runs one system over one question split and writes a self-contained, never-
+  overwritten run folder (config, environment, answers). This is what makes each reported result
+  reproducible and traceable to a git commit.
+
     config.yaml   the exact config used, plus run metadata      outputs.jsonl   one Answer per line
     env.txt       pip freeze, GPU, CUDA, Ollama version and model digest
 
