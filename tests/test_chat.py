@@ -1,5 +1,8 @@
 """Tests for the terminal chat (src/systems/chat.py), with a fake model and scripted keyboard input.
 
+Purpose in the research: Shows the manual-testing chat behaves (logging, independent questions, clean
+  exits) without a GPU.
+
 Covers: each question gets an answer and is logged; commands and blank lines; end of input and Ctrl+C quit
 cleanly; questions are independent (no earlier turn reaches the prompt); a server error ends the chat with a
 message instead of a traceback; the GPU warning; the log is appended to, never overwritten.

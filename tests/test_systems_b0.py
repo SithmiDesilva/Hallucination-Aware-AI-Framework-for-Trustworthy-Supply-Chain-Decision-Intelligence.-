@@ -1,5 +1,8 @@
 """Tests for the B0 pipeline: prompt formatting, abstention rule, LLM wrapper, B0 itself and the run script.
 
+Purpose in the research: Verifies the B0 pipeline end to end (prompt, abstention, wrapper, run folder),
+  plus an opt-in test against the real model.
+
 All use fakes (no GPU, no server) except the last test, which talks to the real Ollama server and runs only
 with RUN_LLM_TESTS=1: it checks the smoke questions end to end and that the same input gives the same output.
 """

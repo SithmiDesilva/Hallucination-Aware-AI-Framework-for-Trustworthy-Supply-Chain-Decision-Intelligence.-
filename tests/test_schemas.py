@@ -1,5 +1,7 @@
 """Tests for src/cards/schemas.py.
 
+Purpose in the research: Verifies the shared record types round-trip and reject malformed data.
+
 Round trip (model -> JSON -> model is unchanged, types preserved) using the plan's own example card,
 question and claim; the Question consistency rules; rejection of unknown fields; the JSONL helpers.
 """
@@ -85,12 +87,12 @@ def test_answerable_question_needs_gold_facts_and_cards():
 def test_dataset_wide_questions_need_facts_but_not_cards():
     base = {**QUESTION, "scope": "dataset", "gold_card_ids": [], "hard_negative_card_ids": []}
     q = Question.model_validate(base)
-    assert q.scope == "dataset" and q.gold_card_ids == [] and Question.model_validate_json(q.model_dump_json()) == q
+    assert q.model_dump()["scope"] == "dataset" and q.gold_card_ids == [] and Question.model_validate_json(q.model_dump_json()) == q
     with pytest.raises(ValidationError):
         Question.model_validate({**base, "gold_facts": []})                   # still needs the real values
     with pytest.raises(ValidationError):
         Question.model_validate({**base, "answerable": False, "unanswerable_type": "nonexistent_entity", "gold_facts": []})
-    assert Question.model_validate(QUESTION).scope == "cards"                  # the default is unchanged
+    assert Question.model_validate(QUESTION).model_dump()["scope"] == "cards"                  # the default is unchanged
     with pytest.raises(ValidationError):
         Question.model_validate({**QUESTION, "gold_card_ids": []})            # card questions still need cards
 
