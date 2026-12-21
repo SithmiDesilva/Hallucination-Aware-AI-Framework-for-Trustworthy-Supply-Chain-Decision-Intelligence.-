@@ -1,5 +1,8 @@
 """Unit tests for the inventory simulator (src/data/simulate_inventory.py).
 
+Purpose in the research: Verifies the inventory simulation against invariants and a hand-computed
+  example, so the simulated facts can be trusted.
+
 Check invariants (stock never negative, units sold + shortfall = demand), order arrival after the
 lead time, no safety stock/shortfall under constant demand, short series shorter than warmup
 returning empty, and a hand-computed day-by-day example.
