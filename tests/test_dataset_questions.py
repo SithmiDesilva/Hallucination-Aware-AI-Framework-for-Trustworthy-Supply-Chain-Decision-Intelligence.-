@@ -1,5 +1,8 @@
 """Tests for the dataset-wide questions (src/bench/dataset_questions.py).
 
+Purpose in the research: Checks the dataset-wide benchmark questions and their answers against the raw
+  CSVs with independent code.
+
 Helpers; the shipped file (complete, unique, dataset scope, no answer leaking into its own question, in sync
 with the generator); the user's own example answers; and brute-force checks straight from the raw CSVs that use
 none of the generator's grouping code (boolean masks and explicit column picks). Skipped without raw data.
