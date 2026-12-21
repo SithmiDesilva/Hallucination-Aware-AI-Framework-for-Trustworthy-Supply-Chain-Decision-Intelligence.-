@@ -1,6 +1,13 @@
 """Integrity checks on the real processed tables in data/processed/ (skipped until `make data` has run).
 
+<<<<<<< Updated upstream
 M5: the declared scope (all 10 stores x 300 items), every row priced, no duplicate store/item/date rows,
+=======
+Purpose in the research: Guards the processed datasets (scope, no duplicates, no personal columns, rule
+  applied), so the thesis' data claims stay true after any rebuild.
+
+M5: the declared scope (10 stores x 300 items), every row priced, no duplicate store/item/date rows,
+>>>>>>> Stashed changes
 no missing dates inside a series, row count consistent with each series' date span.
 DataCo: exactly one row per order, exactly the configured sample size, no personal or unused columns, snake_case
 names, nothing filled (the only nulls are the delay and late of cancelled orders), text categories left as text, values
