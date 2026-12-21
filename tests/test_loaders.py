@@ -1,5 +1,8 @@
 """Unit tests for the data loaders (src/data/load_m5.py, src/data/load_dataco.py) on small synthetic tables.
 
+Purpose in the research: Verifies the cleaning and sampling rules of the loaders on small hand-made
+  tables.
+
 M5: the declared store scope and seeded, category-stratified item sampling; the wide-to-long
 reshape (rows = series x days); the calendar/price join (unpriced days dropped, state-specific SNAP flag).
 DataCo: personal columns dropped; order aggregation and the delay definition; the lateness rule;
