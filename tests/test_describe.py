@@ -1,5 +1,7 @@
 """Tests for src/data/describe.py: the summary tables' totals must match the underlying counts.
 
+Purpose in the research: Checks that the descriptive tables used in the thesis add up to the raw totals.
+
 Synthetic tables check the arithmetic (group rows add up to the All row; late rate and mean delay
 exclude cancelled orders). The raw-data tests recompute the headline totals straight from the downloaded
 CSVs and are skipped when data/raw or data/processed is not available.
